@@ -14,7 +14,7 @@ Ubuntu Basic Commands
 12) sudo (Superuser Do) - execute commands with superuser privileges
 13) apt-get (Package Manager) - used to manage software packages
 14) dpkg (Package Manager) - to install, remove, and manage Debian packages
-Note: A Debian package is a file that contains the executable files, libraries, configuration files, and documentation for a program or set of programs
+* Note: A Debian package is a file that contains the executable files, libraries, configuration files, and documentation for a program or set of programs
 15) wget (Download) - to download files from the internet
 16) chmod (Change Mode) - used to change file permissions
 17) chown (Change Owner) - used to change file ownership
